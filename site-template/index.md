@@ -52,4 +52,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+"My favorite lab was Lab 05 – Linked List because I enjoyed learning how linked lists work in C++. The hardest part was managing pointers and understanding how nodes are connected. I learned how to insert, delete, and traverse nodes, and improved my problem-solving skills."
